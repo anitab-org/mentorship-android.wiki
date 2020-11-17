@@ -28,3 +28,7 @@
 
 * [2018 - Isabel Costa](https://github.com/systers/mentorship-backend/wiki/GSoC-2018-Isabel-Costa)
 * GSoC All Final Reports
+
+**Open Source Hack**
+
+- [September 2020](OSH-September-2020)
