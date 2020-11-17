@@ -1,4 +1,4 @@
-# Open Source Hack
+# Open Source Hack - September 2020 edition
 
 This contains a record of Open Source Hack contributions.
 
