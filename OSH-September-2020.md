@@ -6,7 +6,12 @@ This contains a record of Open Source Hack contributions.
 
 ### Design contributions
 
-This section contains [a list of the Design Pull Requests created for OSH](https://github.com/anitab-org/mentorship-android/pulls?page=1&q=is%3Apr+is%3Aclosed+label%3A%22Category%3A+User+Interface%22+label%3A%22Open+Source+Hack%22). The following issues relate to redesigning current app screens:
+This section contains [a list of the Design Pull Requests created for OSH](https://github.com/anitab-org/mentorship-android/pulls?page=1&q=is%3Apr+is%3Aclosed+label%3A%22Category%3A+User+Interface%22+label%3A%22Open+Source+Hack%22).
+
+- Infographics for Mentorship System [#858](https://github.com/anitab-org/mentorship-android/issues/858)
+    - Solutions: [#893](https://github.com/anitab-org/mentorship-android/pull/893) / [#897](https://github.com/anitab-org/mentorship-android/pull/897) / [#910](https://github.com/anitab-org/mentorship-android/pull/910) / [#905](https://github.com/anitab-org/mentorship-android/pull/905) / [#902](https://github.com/anitab-org/mentorship-android/pull/902)
+
+The following issues relate to redesigning current app screens:
 
 - Home [#901](https://github.com/anitab-org/mentorship-android/issues/901) PRs:
     - [#894](https://github.com/anitab-org/mentorship-android/pull/894)
